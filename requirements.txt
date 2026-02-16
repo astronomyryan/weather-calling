@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+shapely
+rtree
+sqlalchemy
+alembic
+python-dotenv
+twilio
+apscheduler
